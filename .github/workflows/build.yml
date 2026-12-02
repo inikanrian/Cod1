@@ -26,7 +26,7 @@ jobs:
         working-directory: android-apk
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --stacktrace
+          ./gradlew assembleDebug 
       - uses: actions/upload-artifact@v4
         with:
           name: COD1-Recomp-APK
