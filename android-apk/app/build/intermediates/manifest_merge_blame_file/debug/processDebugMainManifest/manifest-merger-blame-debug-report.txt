@@ -1,0 +1,257 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3 Replace com.test.game with the identifier of your game below, e.g.
+4     com.gamemaker.game
+5-->
+6<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+7    package="com.cod1.deluxe"
+8    android:installLocation="auto"
+9    android:versionCode="22"
+10    android:versionName="1.0.0-DELUXE" >
+11
+12    <uses-sdk
+13        android:minSdkVersion="29"
+14        android:targetSdkVersion="34" />
+15
+16    <!-- OpenGL ES 2.0 -->
+17    <uses-feature android:glEsVersion="0x00020000" />
+17-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:9:5-54
+17-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:9:19-51
+18
+19    <!-- Touchscreen support -->
+20    <uses-feature
+20-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:12:5-14:36
+21        android:name="android.hardware.touchscreen"
+21-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:13:9-52
+22        android:required="false" />
+22-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:14:9-33
+23
+24    <!-- Game controller support -->
+25    <uses-feature
+25-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:17:5-19:36
+26        android:name="android.hardware.bluetooth"
+26-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:18:9-50
+27        android:required="false" />
+27-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:19:9-33
+28    <uses-feature
+28-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:20:5-22:36
+29        android:name="android.hardware.gamepad"
+29-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:21:9-48
+30        android:required="false" />
+30-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:22:9-33
+31    <uses-feature
+31-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:23:5-25:36
+32        android:name="android.hardware.usb.host"
+32-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:24:9-49
+33        android:required="false" />
+33-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:25:9-33
+34
+35    <!-- External mouse input events -->
+36    <uses-feature
+36-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:28:5-30:36
+37        android:name="android.hardware.type.pc"
+37-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:29:9-48
+38        android:required="false" />
+38-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:30:9-33
+39
+40    <!-- Audio recording support -->
+41    <!-- if you want to capture audio, uncomment this. -->
+42    <!--
+43         <uses-feature
+44        android:name="android.hardware.microphone"
+45        android:required="false" />
+46    -->
+47
+48
+49    <!-- Allow downloading to the external storage on Android 5.1 and older -->
+50    <!-- <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="22" /> -->
+51
+52
+53    <!-- Allow access to Bluetooth devices -->
+54    <!-- Currently this is just for Steam Controller support and requires setting SDL_HINT_JOYSTICK_HIDAPI_STEAM -->
+55    <!-- <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" /> -->
+56    <!-- <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" /> -->
+57
+58
+59    <!-- Allow access to the vibrator -->
+60    <uses-permission android:name="android.permission.VIBRATE" />
+60-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:47:5-66
+60-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:47:22-63
+61
+62    <!-- GitHub release checks and hand-off to Android's package installer. -->
+63    <uses-permission android:name="android.permission.INTERNET" />
+63-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:50:5-67
+63-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:50:22-64
+64    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+64-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:51:5-83
+64-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:51:22-80
+65
+66    <!-- if you want to capture audio, uncomment this. -->
+67    <!-- <uses-permission android:name="android.permission.RECORD_AUDIO" /> -->
+68    <!--
+69 Create a Java class extending SDLActivity and place it in a
+70         directory under app/src/main/java matching the package, e.g. app/src/main/java/com/gamemaker/game/MyGame.java
+71 
+72         then replace "SDLActivity" with the name of your class (e.g. "MyGame")
+73         in the XML below.
+74
+75         An example Java class can be found in README-android.md
+76    -->
+77    <application
+77-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:64:5-154:19
+78        android:allowBackup="true"
+78-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:66:9-35
+79        android:appCategory="game"
+79-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:69:9-35
+80        android:debuggable="true"
+81        android:extractNativeLibs="true"
+82        android:hardwareAccelerated="true"
+82-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:70:9-43
+83        android:icon="@mipmap/ic_launcher"
+83-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:65:9-43
+84        android:isGame="true"
+84-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:68:9-30
+85        android:label="@string/app_name"
+85-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:64:18-50
+86        android:theme="@style/AppTheme" >
+86-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:67:9-40
+87        <activity
+87-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:72:9-82:20
+88            android:name="org.libsdl.app.LauncherActivity"
+88-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:73:13-45
+89            android:exported="true"
+89-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:76:13-36
+90            android:label="@string/app_name"
+90-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:75:13-45
+91            android:screenOrientation="sensorLandscape"
+91-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:74:13-56
+92            android:theme="@style/LauncherTheme" >
+92-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:77:13-49
+93            <intent-filter>
+93-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:78:13-81:29
+94                <action android:name="android.intent.action.MAIN" />
+94-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:79:17-69
+94-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:79:25-66
+95
+96                <category android:name="android.intent.category.LAUNCHER" />
+96-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:80:17-77
+96-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:80:27-74
+97            </intent-filter>
+98        </activity>
+99
+100        <!--
+101        Example of setting SDL hints from AndroidManifest.xml:
+102        <meta-data android:name="SDL_ENV.SDL_ACCELEROMETER_AS_JOYSTICK" android:value="0"/>
+103        -->
+104
+105        <activity
+105-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:88:9-116:20
+106            android:name="org.libsdl.app.SDLActivity"
+106-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:88:19-45
+107            android:alwaysRetainTaskState="true"
+107-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:90:13-49
+108            android:configChanges="layoutDirection|locale|orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation"
+108-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:92:13-156
+109            android:exported="true"
+109-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:94:13-36
+110            android:label="@string/app_name"
+110-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:89:13-45
+111            android:launchMode="singleInstance"
+111-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:91:13-48
+112            android:preferMinimalPostProcessing="true"
+112-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:93:13-55
+113            android:screenOrientation="sensorLandscape" >
+113-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:95:13-56
+114
+115            <!--
+116                 The engine always creates a 1280x720 (landscape) window with
+117                 SDL_WINDOW_RESIZABLE set and no SDL_HINT_ORIENTATIONS hint, which makes
+118                 SDLActivity.setOrientationBis() fall through to SCREEN_ORIENTATION_FULL_USER
+119                 (i.e. defer entirely to the phone's own rotation lock/sensor state) instead of
+120                 forcing landscape - on a phone locked to or currently held in portrait this
+121                 renders the game sideways. Declaring the orientation here in the manifest
+122                 takes effect from the very first frame, with no runtime hint/timing race.
+123            -->
+124            <!-- Let Android know that we can handle some USB devices and should receive this event -->
+125            <intent-filter>
+125-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:105:13-107:29
+126                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+126-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:106:17-90
+126-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:106:25-87
+127            </intent-filter>
+128            <!-- Drop file event -->
+129            <!--
+130            <intent-filter>
+131                <action android:name="android.intent.action.VIEW" />
+132                <category android:name="android.intent.category.DEFAULT" />
+133                <data android:mimeType="*/*" />
+134            </intent-filter>
+135            -->
+136        </activity>
+137
+138        <!-- Opened from the unified launcher; no separate home-screen icon. -->
+139        <activity
+139-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:119:9-124:54
+140            android:name="org.libsdl.app.ModManagerActivity"
+140-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:120:13-47
+141            android:exported="false"
+141-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:123:13-37
+142            android:label="@string/mod_manager_launcher_name"
+142-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:122:13-62
+143            android:screenOrientation="sensorLandscape"
+143-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:121:13-56
+144            android:theme="@style/ModManagerTheme" />
+144-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:124:13-51
+145        <activity
+145-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:126:9-131:54
+146            android:name="org.libsdl.app.ModSettingsActivity"
+146-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:127:13-48
+147            android:exported="false"
+147-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:130:13-37
+148            android:label="@string/mod_settings_title"
+148-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:129:13-55
+149            android:screenOrientation="sensorLandscape"
+149-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:128:13-56
+150            android:theme="@style/ModManagerTheme" />
+150-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:131:13-51
+151
+152        <!--
+153             Expose app-owned game files through Android's Storage Access Framework.
+154             MANAGE_DOCUMENTS is a signature permission: only the system DocumentsUI can
+155             browse the provider directly, and it grants callers narrow URI permissions.
+156        -->
+157        <provider
+158            android:name="org.libsdl.app.COD1DocumentsProvider"
+158-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:137:13-50
+159            android:authorities="com.cod1.deluxe.documents"
+159-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:138:13-61
+160            android:exported="true"
+160-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:139:13-36
+161            android:grantUriPermissions="true"
+161-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:140:13-47
+162            android:permission="android.permission.MANAGE_DOCUMENTS" >
+162-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:141:13-69
+163            <intent-filter>
+163-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:142:13-144:29
+164                <action android:name="android.content.action.DOCUMENTS_PROVIDER" />
+164-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:143:17-84
+164-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:143:25-81
+165            </intent-filter>
+166        </provider>
+167
+168        <!--
+169             Serves only cache/updates/COD1Deluxe_update.apk, read-only, after
+170             UpdateManager verifies its GitHub digest and signing certificate.
+171        -->
+172        <provider
+173            android:name="org.libsdl.app.UpdateFileProvider"
+173-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:150:13-47
+174            android:authorities="com.cod1.deluxe.updates"
+174-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:151:13-59
+175            android:exported="false"
+175-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:152:13-37
+176            android:grantUriPermissions="true" />
+176-->/data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:153:13-47
+177    </application>
+178
+179</manifest>

@@ -1,0 +1,16 @@
+# COD1 Deluxe Recomp - TODO
+- [x] Clone Unleashed (contoh launcher)
+- [x] Clone ioq3 (mesin COD1)
+- [x] Copy code + android-apk ke project
+- [x] Ganti package: com.sega.sonicunr -> com.cod1.deluxe
+- [x] Ganti icon + nama app jadi COD1 Deluxe
+- [x] Ganti version jadi 1.0.0-DELUXE
+- [x] Cek sisa kata Sonic/Unleashed di semua file - BERSIH 100%
+- [x] Bedah AppStorage: game di COD1Deluxe/game/main/pak0.pk3
+- [x] Launcher ngerti COD1: default.xex -> main/pak0.pk3, DLC -> uo
+- [ ] Sambungin launcher ke CL_Init (mesin ioq3)
+- [ ] Bedah Android.mk + SDLActivity (native bridge)
+- [ ] Tambah touch controls
+- [ ] Tambah file COD1: pak0.pk3
+- [ ] Build APK pertama, test di Mali-G57
+- [ ] Fitur Deluxe: HD textures, 120 FPS, FOV slider

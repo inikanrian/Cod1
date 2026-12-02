@@ -1,0 +1,189 @@
+-- Merging decision tree log ---
+provider#org.libsdl.app.COD1DocumentsProvider
+INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:136:9-145:20
+	android:grantUriPermissions
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:140:13-47
+	android:authorities
+		INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:138:13-61
+	android:exported
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:139:13-36
+	android:permission
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:141:13-69
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:137:13-50
+provider#org.libsdl.app.UpdateFileProvider
+INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:149:9-153:50
+	android:grantUriPermissions
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:153:13-47
+	android:authorities
+		INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:151:13-59
+	android:exported
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:152:13-37
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:150:13-47
+manifest
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:5:1-156:12
+INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:5:1-156:12
+INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:5:1-156:12
+INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:5:1-156:12
+	package
+		INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:5:11-69
+	android:installLocation
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:6:5-35
+uses-feature#0x00020000
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:9:5-54
+	android:glEsVersion
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:9:19-51
+uses-feature#android.hardware.touchscreen
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:12:5-14:36
+	android:required
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:14:9-33
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:13:9-52
+uses-feature#android.hardware.bluetooth
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:17:5-19:36
+	android:required
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:19:9-33
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:18:9-50
+uses-feature#android.hardware.gamepad
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:20:5-22:36
+	android:required
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:22:9-33
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:21:9-48
+uses-feature#android.hardware.usb.host
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:23:5-25:36
+	android:required
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:25:9-33
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:24:9-49
+uses-feature#android.hardware.type.pc
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:28:5-30:36
+	android:required
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:30:9-33
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:29:9-48
+uses-permission#android.permission.VIBRATE
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:47:5-66
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:47:22-63
+uses-permission#android.permission.INTERNET
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:50:5-67
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:50:22-64
+uses-permission#android.permission.REQUEST_INSTALL_PACKAGES
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:51:5-83
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:51:22-80
+application
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:64:5-154:19
+INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:64:5-154:19
+	android:extractNativeLibs
+		INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:64:18-50
+	android:hardwareAccelerated
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:70:9-43
+	android:appCategory
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:69:9-35
+	android:icon
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:65:9-43
+	android:allowBackup
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:66:9-35
+	android:theme
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:67:9-40
+	android:isGame
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:68:9-30
+activity#org.libsdl.app.LauncherActivity
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:72:9-82:20
+	android:screenOrientation
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:74:13-56
+	android:label
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:75:13-45
+	android:exported
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:76:13-36
+	android:theme
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:77:13-49
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:73:13-45
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:78:13-81:29
+action#android.intent.action.MAIN
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:79:17-69
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:79:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:80:17-77
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:80:27-74
+activity#org.libsdl.app.SDLActivity
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:88:9-116:20
+	android:screenOrientation
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:95:13-56
+	android:label
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:89:13-45
+	android:launchMode
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:91:13-48
+	android:exported
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:94:13-36
+	android:configChanges
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:92:13-156
+	android:alwaysRetainTaskState
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:90:13-49
+	android:preferMinimalPostProcessing
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:93:13-55
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:88:19-45
+intent-filter#action:name:android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:105:13-107:29
+action#android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:106:17-90
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:106:25-87
+activity#org.libsdl.app.ModManagerActivity
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:119:9-124:54
+	android:screenOrientation
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:121:13-56
+	android:label
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:122:13-62
+	android:exported
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:123:13-37
+	android:theme
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:124:13-51
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:120:13-47
+activity#org.libsdl.app.ModSettingsActivity
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:126:9-131:54
+	android:screenOrientation
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:128:13-56
+	android:label
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:129:13-55
+	android:exported
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:130:13-37
+	android:theme
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:131:13-51
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:127:13-48
+intent-filter#action:name:android.content.action.DOCUMENTS_PROVIDER
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:142:13-144:29
+action#android.content.action.DOCUMENTS_PROVIDER
+ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:143:17-84
+	android:name
+		ADDED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml:143:25-81
+uses-sdk
+INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
+INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /data/data/com.termux/files/home/recomp/COD1-Recomp-Android/android-apk/app/src/main/AndroidManifest.xml
