@@ -17,7 +17,7 @@ LOCAL_C_INCLUDES := $(LOCAL_PATH)/$(SDL_PATH)/include \
   $(LOCAL_PATH)/../../../code/cgame \
   $(LOCAL_PATH)/../../../code/ui \
   $(LOCAL_PATH)/../../../code/server
-
+  $(LOCAL_PATH)/../../../code/rankings/1.0/gr
 # Ambil semua .c ioq3, KECUALI yang Windows / macOS / tools
 MY_CODE := $(LOCAL_PATH)/../../../code
 LOCAL_SRC_FILES := $(wildcard $(MY_CODE)/client/*.c) \
