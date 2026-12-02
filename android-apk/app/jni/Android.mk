@@ -1,6 +1,8 @@
+
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
+
 LOCAL_MODULE := main
 SDL_PATH := ../SDL
 
@@ -17,8 +19,7 @@ LOCAL_C_INCLUDES := $(LOCAL_PATH)/$(SDL_PATH)/include \
   $(LOCAL_PATH)/../../../code/cgame \
   $(LOCAL_PATH)/../../../code/ui \
   $(LOCAL_PATH)/../../../code/server
-  $(LOCAL_PATH)/../../../code/rankings/1.0/gr
-# Ambil semua .c ioq3, KECUALI yang Windows / macOS / tools
+
 MY_CODE := $(LOCAL_PATH)/../../../code
 
 LOCAL_SRC_FILES := $(wildcard $(MY_CODE)/client/*.c) \
@@ -37,7 +38,6 @@ LOCAL_SRC_FILES := $(wildcard $(MY_CODE)/client/*.c) \
   $(MY_CODE)/sys/con_passive.c \
   $(MY_CODE)/sys/con_tty.c
 
-# Path relatif buat ndk-build
 LOCAL_SRC_FILES := $(LOCAL_SRC_FILES:$(LOCAL_PATH)/%=%)
 
 LOCAL_CFLAGS := -DUSE_SDL=1 -DUSE_OPENGL=1 -DUSE_RENDERER_DLOPEN=0 \
@@ -48,5 +48,4 @@ LOCAL_LDLIBS := -lGLESv1_CM -lGLESv2 -lOpenSLES -llog -landroid -lm -lz
 
 include $(BUILD_SHARED_LIBRARY)
 
-# Build SDL2 bareng main, biar LOCAL_SHARED_LIBRARIES := SDL2 ketemu!
 include $(LOCAL_PATH)/SDL/Android.mk
