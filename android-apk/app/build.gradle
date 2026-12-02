@@ -12,7 +12,7 @@ android {
         namespace "org.libsdl.app"
     }
     compileSdkVersion 34
-    ndkVersion ndkVersion "27.3.13750724" 
+    ndkVersion "27.3.13750724"
     defaultConfig {
         // Java sources and JNI bindings stay in the org.libsdl.app namespace (SDL
         // registers natives against those class names); only the install identity
