@@ -26,7 +26,7 @@ LOCAL_SRC_FILES := $(wildcard $(MY_CODE)/client/*.c) \
   $(wildcard $(MY_CODE)/qcommon/*.c) \
   $(filter-out $(MY_CODE)/server/sv_rankings.c,$(wildcard $(MY_CODE)/server/*.c)) \
   $(wildcard $(MY_CODE)/botlib/*.c) \
-  $(wildcard $(MY_CODE)/game/*.c) \
+  $(filter-out $(MY_CODE)/game/g_rankings.c,$(wildcard $(MY_CODE)/game/*.c)) \
   $(wildcard $(MY_CODE)/cgame/*.c) \
   $(wildcard $(MY_CODE)/ui/*.c) \
   $(wildcard $(MY_CODE)/renderercommon/*.c) \
@@ -49,3 +49,4 @@ LOCAL_LDLIBS := -lGLESv1_CM -lGLESv2 -lOpenSLES -llog -landroid -lm -lz
 include $(BUILD_SHARED_LIBRARY)
 
 include $(LOCAL_PATH)/SDL/Android.mk
+
