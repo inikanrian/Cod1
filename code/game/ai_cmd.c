@@ -54,7 +54,13 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 #include "match.h"				//string matching types and vars
 
 // for the voice chats
+#ifndef VOICECHAT_YES
+#define VOICECHAT_YES "yes"
+#endif
 
+#ifndef VOICECHAT_TAUNT
+#define VOICECHAT_TAUNT "taunt"
+#endif
 int notleader[MAX_CLIENTS];
 
 #ifdef DEBUG
