@@ -33,7 +33,8 @@
 #include <sys/stat.h>
 #include <sys/time.h>
 #endif
-
+#include <sys/mman.h>
+#include <sys/stat.h>
 #include <fcntl.h>
 #include <stdint.h>
 #include <stdlib.h>
