@@ -22,7 +22,7 @@ LOCAL_C_INCLUDES := $(LOCAL_PATH)/$(SDL_PATH)/include \
 MY_CODE := $(LOCAL_PATH)/../../../code
 LOCAL_SRC_FILES := $(wildcard $(MY_CODE)/client/*.c) \
   $(wildcard $(MY_CODE)/qcommon/*.c) \
-  $(wildcard $(MY_CODE)/server/*.c) \
+  $(filter-out $(MY_CODE)/server/sv_rankings.c,$(wildcard $(MY_CODE)/server/*.c)) \
   $(wildcard $(MY_CODE)/botlib/*.c) \
   $(wildcard $(MY_CODE)/game/*.c) \
   $(wildcard $(MY_CODE)/cgame/*.c) \
