@@ -20,7 +20,8 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 ===========================================================================
 */
 #include "client.h"
-
+static cvar_t con_autochat_fb = { .integer = 1 };
+#define con_autochat (&con_autochat_fb)
 /*
 
 key up events are sent even if in console mode
