@@ -55,10 +55,7 @@ android {
             }
         }
     }
-    // UnleashedRecomp's libmain.so is built separately by the project's own CMake pipeline
-    // (see build_android_target.bat) and copied into src/main/jniLibs/arm64-v8a/ manually;
-    // Gradle's own ndk-build of jni/Android.mk (which would produce a conflicting SDL2-only
-    // libmain.so) is intentionally not used here.
+    // FIX COD1: Build libmain.so dari jni/Android.mk via Gradle
     // Legacy (extracted-to-disk) native lib packaging is required while
     // libVkLayer_khronos_validation.so is bundled in jniLibs/: Android's Vulkan loader
     // discovers app-provided layers by scanning ApplicationInfo.nativeLibraryDir on disk,
@@ -72,7 +69,11 @@ android {
     lint {
         abortOnError false
     }
-
+    externalNativeBuild {
+        ndkBuild {
+            path "jni/Android.mk"
+        }
+    }
     if (buildAsLibrary) {
         libraryVariants.all { variant ->
             variant.outputs.each { output ->
