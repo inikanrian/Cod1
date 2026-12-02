@@ -27,7 +27,7 @@ LOCAL_SRC_FILES := $(wildcard $(MY_CODE)/client/*.c) \
   $(filter-out $(MY_CODE)/server/sv_rankings.c,$(wildcard $(MY_CODE)/server/*.c)) \
   $(wildcard $(MY_CODE)/botlib/*.c) \
   $(filter-out $(MY_CODE)/game/g_rankings.c,$(wildcard $(MY_CODE)/game/*.c)) \
-  $(wildcard $(MY_CODE)/cgame/*.c) \
+  $(filter-out $(MY_CODE)/cgame/cg_newdraw.c,$(wildcard $(MY_CODE)/cgame/*.c)) \
   $(wildcard $(MY_CODE)/ui/*.c) \
   $(wildcard $(MY_CODE)/renderercommon/*.c) \
   $(wildcard $(MY_CODE)/renderergl1/*.c) \
