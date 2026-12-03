@@ -44,7 +44,40 @@ It declares the UI constants used by this codebase.
 #define UI_NETMAPSCREENSHOTS           26
 #define UI_NETMAPTIMETOBEAT            27
 #define UI_NETMAPTYPE                  28
-#define UI_NETMAPCINEMATIC             29
+
+// Additional Team Arena / compatibility owner-draw constants
+#define UI_PLAYERMODEL                 30
+#define UI_CLANCINEMATIC               31
+#define UI_PREVIEWCINEMATIC            32
+#define UI_JOINGAMETYPE                33
+#define UI_MAPPREVIEW                  34
+#define UI_MAP_TIMETOBEAT              35
+#define UI_MAPCINEMATIC                36
+#define UI_STARTMAPCINEMATIC           37
+#define UI_NETMAPPREVIEW               38
+#define UI_TIER                        39
+#define UI_TIERMAP1                    40
+#define UI_TIERMAP2                    41
+#define UI_TIERMAP3                    42
+#define UI_PLAYERLOGO                  43
+#define UI_PLAYERLOGO_METAL            44
+#define UI_PLAYERLOGO_NAME             45
+#define UI_OPPONENTLOGO                46
+#define UI_OPPONENTLOGO_METAL          47
+#define UI_OPPONENTLOGO_NAME           48
+#define UI_OPPONENTMODEL               49
+#define UI_TIER_MAPNAME                50
+#define UI_TIER_GAMETYPE               51
+#define UI_ALLMAPS_SELECTION           52
+#define UI_MAPS_SELECTION              53
+#define UI_OPPONENT_NAME               54
+#define UI_BOTNAME                     55
+#define UI_BOTSKILL                    56
+#define UI_REDBLUE                     57
+#define UI_CROSSHAIR                   58
+#define UI_SELECTEDPLAYER              59
+#define UI_SERVERREFRESHDATE           60
+#define UI_KEYBINDSTATUS               61
 
 // Visibility flags
 #define UI_SHOW_FAVORITESERVERS        0x0001
