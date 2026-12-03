@@ -13,6 +13,7 @@ LOCAL_C_INCLUDES := $(LOCAL_PATH)/$(SDL_PATH)/include \
   $(LOCAL_PATH)/../../../code/sys \
   $(LOCAL_PATH)/../../../code/sdl \
   $(LOCAL_PATH)/../../../code/renderercommon \
+    $(LOCAL_PATH)/../../../code/thirdparty/jpeg-9f \
   $(LOCAL_PATH)/../../../code/renderergl1 \
   $(LOCAL_PATH)/../../../code/botlib \
   $(LOCAL_PATH)/../../../code/game \
@@ -30,6 +31,7 @@ LOCAL_SRC_FILES := $(wildcard $(MY_CODE)/client/*.c) \
   $(filter-out $(MY_CODE)/cgame/cg_newdraw.c,$(wildcard $(MY_CODE)/cgame/*.c)) \
   $(wildcard $(MY_CODE)/ui/*.c) \
   $(wildcard $(MY_CODE)/renderercommon/*.c) \
+    $(wildcard $(MY_CODE)/thirdparty/jpeg-9f/*.c) \
   $(wildcard $(MY_CODE)/renderergl1/*.c) \
   $(wildcard $(MY_CODE)/sdl/*.c) \
   $(MY_CODE)/sys/sys_main.c \
@@ -41,7 +43,7 @@ LOCAL_SRC_FILES := $(wildcard $(MY_CODE)/client/*.c) \
 LOCAL_SRC_FILES := $(LOCAL_SRC_FILES:$(LOCAL_PATH)/%=%)
 
 LOCAL_CFLAGS := -DBOTLIB -DUSE_SDL=1 -DUSE_OPENGL=1 -DUSE_RENDERER_DLOPEN=0 \
-  -DDEDICATED=0 -DANDROID -D__ANDROID__ -O2 -fPIC
+  -DDEDICATED=0 -DANDROID -D__ANDROID__ -DUSE_INTERNAL_JPEG -O2 -fPIC
 
 LOCAL_SHARED_LIBRARIES := SDL2
 LOCAL_LDLIBS := -lGLESv1_CM -lGLESv2 -lOpenSLES -llog -landroid -lm -lz
