@@ -76,15 +76,22 @@ It declares the UI constants used by this codebase.
 #define UI_MAPS_SELECTION 256
 
 // Visibility flags
-#define UI_SHOW_FAVORITESERVERS        0x0001
-#define UI_SHOW_ADDPREFERRED           0x0002
-#define UI_SHOW_FILTEREDSERVERS        0x0004
-#define UI_SHOW_FAVORITES              0x0008
-#define UI_SHOW_NEWBESTTIME            0x0010
+#define UI_SHOW_LEADER                 0x0001
+#define UI_SHOW_NOTLEADER              0x0002
+#define UI_SHOW_FAVORITESERVERS        0x0004
+#define UI_SHOW_ANYNONTEAMGAME         0x0008
+#define UI_SHOW_ANYTEAMGAME            0x0010
 #define UI_SHOW_NEWHIGHSCORE           0x0020
 #define UI_SHOW_DEMOAVAILABLE          0x0040
-#define UI_SHOW_NETANYTEAMGAME         0x0080
-#define UI_SHOW_NETANYNONTEAMGAME      0x0100
+#define UI_SHOW_NEWBESTTIME            0x0080
+#define UI_SHOW_FFA                    0x0100
+#define UI_SHOW_NOTFFA                 0x0200
+#define UI_SHOW_NETANYNONTEAMGAME      0x0400
+#define UI_SHOW_NETANYTEAMGAME         0x0800
+#define UI_SHOW_NOTFAVORITESERVERS     0x1000
+#define UI_SHOW_ADDPREFERRED           0x2000
+#define UI_SHOW_FILTEREDSERVERS        0x4000
+#define UI_SHOW_FAVORITES              0x8000
 
 // Voice chat strings
 #define VOICECHAT_GETFLAG "getflag"
