@@ -75,6 +75,24 @@ It declares the UI constants used by this codebase.
 #define UI_STARTMAPCINEMATIC 255
 #define UI_MAPS_SELECTION 256
 
+// Feeder definitions
+#define FEEDER_HEADS             0x00
+#define FEEDER_MAPS              0x01
+#define FEEDER_SERVERS           0x02
+#define FEEDER_CLANS             0x03
+#define FEEDER_ALLMAPS           0x04
+#define FEEDER_REDTEAM_LIST      0x05
+#define FEEDER_BLUETEAM_LIST     0x06
+#define FEEDER_PLAYER_LIST       0x07
+#define FEEDER_TEAM_LIST         0x08
+#define FEEDER_MODS              0x09
+#define FEEDER_DEMOS             0x0a
+#define FEEDER_SCOREBOARD        0x0b
+#define FEEDER_Q3HEADS           0x0c
+#define FEEDER_SERVERSTATUS      0x0d
+#define FEEDER_FINDPLAYER        0x0e
+#define FEEDER_CINEMATICS        0x0f
+
 // Visibility flags
 #define UI_SHOW_LEADER                 0x0001
 #define UI_SHOW_NOTLEADER              0x0002
