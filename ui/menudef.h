@@ -138,3 +138,40 @@ It declares the UI constants used by this codebase.
 #define VOICECHAT_ONDEFENSE "ondefense"
 
 #endif
+
+
+/* Missing UI shared definitions */
+#define ITEM_TYPE_TEXT 0                  // simple text
+#define ITEM_TYPE_BUTTON 1                // button, basically text with a border
+#define ITEM_TYPE_RADIOBUTTON 2           // toggle button, may be grouped
+#define ITEM_TYPE_CHECKBOX 3              // check box
+#define ITEM_TYPE_EDITFIELD 4             // editable text, associated with a cvar
+#define ITEM_TYPE_COMBO 5                 // drop down list
+#define ITEM_TYPE_LISTBOX 6               // scrollable list
+#define ITEM_TYPE_MODEL 7                 // model
+#define ITEM_TYPE_OWNERDRAW 8             // owner draw, name specs what it is
+#define ITEM_TYPE_NUMERICFIELD 9          // editable text, associated with a cvar
+#define ITEM_TYPE_SLIDER 10               // mouse speed, volume, etc.
+#define ITEM_TYPE_YESNO 11                // yes no cvar setting
+#define ITEM_TYPE_MULTI 12                // multiple list setting, enumerated
+#define ITEM_TYPE_BIND 13		              // multiple list setting, enumerated
+#define ITEM_ALIGN_LEFT 0                 // left alignment
+#define ITEM_ALIGN_CENTER 1               // center alignment
+#define ITEM_ALIGN_RIGHT 2                // right alignment
+#define WINDOW_BORDER_NONE 0              // no border
+#define WINDOW_BORDER_FULL 1              // full border based on border color ( single pixel )
+#define WINDOW_BORDER_HORZ 2              // horizontal borders only
+#define WINDOW_BORDER_VERT 3              // vertical borders only
+#define WINDOW_BORDER_KCGRADIENT 4        // horizontal border using the gradient bars
+#define WINDOW_STYLE_EMPTY 0              // no background
+#define WINDOW_STYLE_FILLED 1             // filled with background color
+#define WINDOW_STYLE_GRADIENT 2           // gradient bar based on background color
+#define WINDOW_STYLE_SHADER   3           // gradient bar based on background color
+#define WINDOW_STYLE_TEAMCOLOR 4          // team color
+#define WINDOW_STYLE_CINEMATIC 5          // cinematic
+#define MENU_TRUE 1                       // uh.. true
+#define MENU_FALSE 0                      // and false
+#define HUD_VERTICAL				0x00
+#define HUD_HORIZONTAL				0x01
+#define LISTBOX_TEXT  0x00
+#define LISTBOX_IMAGE 0x01
